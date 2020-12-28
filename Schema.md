@@ -81,7 +81,7 @@ index on listingId, FK references Listings
 | body | text | not null |
 | rating | int | not null |
 | raterId | int | FK, not null |
-| guestReviewedId | int | FK, not null |
+| guestReviewId | int | FK, not null |
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
