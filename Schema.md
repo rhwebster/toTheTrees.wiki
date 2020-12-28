@@ -87,3 +87,10 @@
 
 - index on raterId, FK references Users
 - index on guestReviewId , FK references Users
+
+## Favorites
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| id | serial | PK |
+| listingId | int | FK, not null |
+| userId | int | FK, not null |
