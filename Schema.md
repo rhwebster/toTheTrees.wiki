@@ -8,7 +8,7 @@
 | UserId | serial | PK, not null |
 | FirstName | string | not null |
 | LastName | string | not null |
-| Address1 (street & number) | string | not null |
+| Address1 (Street & Number) | string | not null |
 | Address2 (PO Box / Apt Number) | string |  |
 | Address3 (City, State, Zip Code) | string | not null |
 | email | string | unique, indexed, not null |
@@ -28,7 +28,7 @@
 | Name | string | not null |
 | latitude | float | not null, indexed |
 | longitude | float | not null, indexed |
-| Address1 (street & number) | string | not null |
+| Address1 (Street & Number) | string | not null |
 | Address2 (PO Box / Apt Number) | string |  |
 | Address3 (City, State, Zip Code) | string | not null |
 | ownerId | int | FK, not null, indexed |
