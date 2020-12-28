@@ -16,9 +16,9 @@
 | createdAt | date | not null |
 | updatedAt | current timestamp | not null |
 
-indexed on email, unique: true
-indexed on sessionToken, unique: true
-index on favorites, FK references listings
+- indexed on email, unique: true
+- indexed on sessionToken, unique: true
+- index on favorites, FK references listings
 
 ## Listings
 
@@ -39,8 +39,8 @@ index on favorites, FK references listings
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-index on ownerId, FK references users
-index on longitude, latitude
+- index on ownerId, FK references users
+- index on longitude, latitude
 
 ## Bookings
 
@@ -55,8 +55,8 @@ index on longitude, latitude
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-index on listingId, FK references Listings
-index on guestId, FK references Users
+- index on listingId, FK references Listings
+- index on guestId, FK references Users
 
 ## Treehouse Reviews
 
@@ -70,8 +70,8 @@ index on guestId, FK references Users
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-index on raterId, FK references Users
-index on listingId, FK references Listings
+- index on raterId, FK references Users
+- index on listingId, FK references Listings
 
 ## Guest Reviews
 
@@ -85,5 +85,5 @@ index on listingId, FK references Listings
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-index on raterId, FK references Users
-index on guestReviewedId , FK references Users
+- index on raterId, FK references Users
+- index on guestReviewedId , FK references Users
