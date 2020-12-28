@@ -92,5 +92,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | serial | PK |
-| listingId | int | FK, not null |
-| userId | int | FK, not null |
+| listingId | int | indexed, FK, not null |
+| userId | int | indexed, FK, not null |
+
+- index on listingId, FK references Listings
+- index on userId, FK references Users
