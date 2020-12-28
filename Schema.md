@@ -89,4 +89,4 @@
 | updatedAt | current_timestamp | not null |
 
 - index on raterId, FK references Users
-- index on guestReviewedId , FK references Users
+- index on guestReviewId , FK references Users
