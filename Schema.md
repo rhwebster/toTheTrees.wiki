@@ -1,3 +1,6 @@
+![DB Schema](https://app.quickdatabasediagrams.com/#/d/yidHTp)
+
+
 ## Users
 
 | Column Name | Data Type | Details |
