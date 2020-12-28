@@ -13,15 +13,12 @@
 | Address3 | string | not null |
 | email | string | unique, indexed, not null |
 | hashedPassword | varchar | not null |
-| favorites | int | FK |
 | rating | int |  |
-| sessionToken | string | not null, unique, indexed |
 | createdAt | date | not null |
 | updatedAt | current timestamp | not null |
 
 - indexed on email, unique: true
 - indexed on sessionToken, unique: true
-- index on favorites, FK references listings
 
 ## Listings
 
@@ -38,7 +35,7 @@
 | Description | text | not null |
 | rating | int |  |
 | Max Guests | int | not null |
-| Price | float | not null |
+| Price Per Day | float | not null |
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
