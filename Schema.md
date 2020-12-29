@@ -6,8 +6,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | serial | PK, not null |
-| FirstName | string | not null |
-| LastName | string | not null |
+| First Name | string | not null |
+| Last Name | string | not null |
 | Address1 (Street & Number) | string | not null |
 | Address2 (PO Box / Apt Number) | string |  |
 | Address3 (City, State, Zip Code) | string | not null |
@@ -65,7 +65,7 @@
 | id | serial | PK |
 | body | text | not null |
 | rating | int | not null |
-| raterId | int | FK, not null, indexed |
+| guestId | int | FK, not null, indexed |
 | listingId | int | FK, not null, indexed |
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
@@ -80,8 +80,8 @@
 | id | serial | PK |
 | body | text | not null |
 | rating | int | not null |
-| raterId | int | FK, not null |
-| guestReviewId | int | FK, not null |
+| ownerId | int | FK, not null |
+| guestId | int | FK, not null |
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
