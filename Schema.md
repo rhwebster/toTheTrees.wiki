@@ -5,7 +5,7 @@
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| UserId | serial | PK, not null |
+| id | serial | PK, not null |
 | FirstName | string | not null |
 | LastName | string | not null |
 | Address1 (Street & Number) | string | not null |
@@ -24,7 +24,7 @@
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| ListingId | serial| PK |
+| id | serial| PK |
 | Name | string | not null |
 | latitude | float | not null, indexed |
 | longitude | float | not null, indexed |
@@ -42,11 +42,11 @@
 - index on ownerId, FK references users
 - index on longitude, latitude
 
-## Bookings
+## Reservations
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| BookingId | serial | PK |
+| id | serial | PK |
 | startDate | date | not null |
 | endDate | date | not null |
 | numGuests | int | not null |
@@ -62,7 +62,7 @@
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| treeReviewID | serial | PK |
+| id | serial | PK |
 | body | text | not null |
 | rating | int | not null |
 | raterId | int | FK, not null, indexed |
@@ -77,7 +77,7 @@
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
-| renterReviewId | serial | PK |
+| id | serial | PK |
 | body | text | not null |
 | rating | int | not null |
 | raterId | int | FK, not null |
