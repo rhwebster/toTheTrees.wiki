@@ -18,7 +18,6 @@
 | updatedAt | current timestamp | not null |
 
 - indexed on email, unique: true
-- indexed on sessionToken, unique: true
 
 ## Listings
 
@@ -70,7 +69,7 @@
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-- index on raterId, FK references Users
+- index on guestId, FK references Users
 - index on listingId, FK references Listings
 
 ## Guest Reviews
@@ -85,8 +84,8 @@
 | createdAt | date | not null |
 | updatedAt | current_timestamp | not null |
 
-- index on raterId, FK references Users
-- index on guestReviewId , FK references Users
+- index on ownerId, FK references Users
+- index on guestId , FK references Users
 
 ## Favorites
 | Column Name | Data Type | Details |
